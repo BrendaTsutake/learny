@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f5e6ff 0%, #b873f5 50%, #903df4 100%);
+    padding: 20px;
+}
+
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.75); 
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    display: flex;
+    width: 100%;
+    max-width: 850px;
+    overflow: hidden;
+    padding: 40px;
+    gap: 40px;
+}
+
+.brand-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.brand-section .logo {
+    max-width: 180px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.brand-section .slogan {
+    color: #7b43a9;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.brand-section .illustration {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/*Formulário) */
+.form-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 20px;
+}
+
+.form-section h2 {
+    color: #582a7a;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.form-section .subtitle {
+    color: #8e62b5;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+/* Inputs e Labels */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    color: #8e62b5;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 20px;
+    border: 2px solid #e2d5f3;
+    border-radius: 30px;
+    font-size: 0.95rem;
+    color: #555;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.input-group input:focus {
+    border-color: #9c5ce6;
+    box-shadow: 0 0 8px rgba(156, 92, 230, 0.2);
+}
+
+.input-group input::placeholder {
+    color: #bfa6dc;
+}
+
+/* Botão de Login */
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    background-color: #5a277a;
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.btn-login:hover {
+    background-color: #451b5e;
+}
+
+/* Link de cadastro abaixo */
+.signup-link {
+    text-align: center;
+    color: #8e62b5;
+    font-size: 0.95rem;
+}
+
+.signup-link a {
+    color: #5a277a;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade para mobile */
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+    
+    .form-section {
+        padding-left: 0;
+    }
+    
+    .brand-section .illustration {
+        max-width: 250px;
+        margin-bottom: 20px;
+    }
+}
